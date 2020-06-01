@@ -12,7 +12,7 @@ The following assets are required to run the JC-AutoPkg-Importer
 
 ### Installing AutoPkg and the JC-AutoPkg-Importer
 
-To install the JumpCloud AutoPkg Importer, first ensure AutoPkg](https://github.com/autopkg/autopkg) is installed. Because AutoPkg contains it's own version of Python, the JumpCloud AutoPkg Importer must be made accessible to that version of Python.
+To install the JumpCloud AutoPkg Importer, first ensure [AutoPkg](https://github.com/autopkg/autopkg) is installed. Because AutoPkg contains it's own version of Python, the JumpCloud AutoPkg Importer must be made accessible to that version of Python.
 
 Copy the JumpCloudImporter.py file to `/Library/AutoPkg/autopkglib/` to make the importer available in the AutoPkg context.
 
