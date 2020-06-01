@@ -25,7 +25,7 @@ The default value for this argument is "000000000000000000000000" which correspo
 ### JC_TYPE
 
 There are three valid values which can be passed into each the JC_TYPE field:
-self, auto or update.
+self, auto or update. The "Self" JC_Type is the default behavior.
 
 **self**: This type of AutoPkg run builds a group and command based on the JC_SYSGROUP variable. Given that System Insights is required to query systems for applications, a JC_TYPE of self would not invoke System Insights for this task. Manual assignment of systems would be required.
 
