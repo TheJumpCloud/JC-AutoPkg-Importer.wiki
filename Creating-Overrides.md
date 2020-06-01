@@ -9,11 +9,16 @@ autopkg make-override Firefox.pkg
 Override file saved to /Users/Administrator/Library/AutoPkg/RecipeOverrides/Firefox.pkg.recipe.
 ```
 
-The override file is saved to /Users/Administrator/Library/AutoPkg/RecipeOverrides/Firefox.pkg.recipe and can be modified to run the JC-AutoPkg-Importer by adding the following lines under the ParentRecipe key string pair.
+The override file is saved to /Users/Administrator/Library/AutoPkg/RecipeOverrides/Firefox.pkg.recipe and can be modified to run the JC-AutoPkg-Importer by adding the "Process" block lines directly below a ParentRecipe key string pair.
 
 ```XML
 <key>ParentRecipe</key>
 <string>com.github.autopkg.AutoPkgGitMaster</string>
+```
+
+Copy and paste the following code block into a recipe override below the "ParentRecipe" key string pair
+
+```XML
 <key>Process</key>
 <array>
     <dict>
@@ -24,10 +29,12 @@ The override file is saved to /Users/Administrator/Library/AutoPkg/RecipeOverrid
             <key>JC_DIST</key>
             <string>AWS</string>
             <key>JC_SYSGROUP</key>
-            <string>%NAME%-AutoPkg-%version%</string>
+            <string>AutoPkg-%NAME%-%version%</string>
             <key>JC_TYPE</key>
             <string>auto</string>
         </dict>
     </dict>
 </array>
 ```
+
+The XML block instructs the recipe to run the JC-AutoPkg-Importer processor during each recipe run. Additional Argument key/string pairs can be specified to customize the type of command and system group to be generated.

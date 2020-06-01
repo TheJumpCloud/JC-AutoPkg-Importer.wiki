@@ -4,13 +4,12 @@
 
 ### Configuration Steps
 
-* [Step 1 - Install Dependancies](Step-1-Dependancies)
-* [Step 2 - Configure AWS Bucket](Step-2-Configure-AWS)
-* [Step 3 - Install Importer](Step-3-Install-JC-Importer)
+* [Installation](Installation)
 
 ### Using the Importer
 
 * [Creating JumpCloud Overrides](Creating-Overrides)
+* [Recipe Arguments](Arguments)
 * [Deployment Scenarios](Deployment-Scenarios)
 * [Updating Applications](Updating-Applications)
 
