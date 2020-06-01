@@ -18,6 +18,10 @@ Copy the JumpCloudImporter.py file to `/Library/AutoPkg/autopkglib/` to make the
 
 After copying the JumpCloudImporter.py file to AutoPkg's python library, follow the remaining steps to ensure AutoPkg can access your S3 bucket and the JumpCloud Python API.
 
+Your JumpCloud API key is required to makes changes to your JumpCloud organization. See the [arguments documentation](Arguments.md#JC_API) for more information on the API Key variable. Add your API Key to the your autopkg preferences profile using the defaults command.
+
+`defaults write ~/Library/Preferences/com.github.autopkg.plist JC_API yourApiKey`
+
 ### AutoPKG 2.0+ Dependencies
 
 AutoPkg 2.0+ contains it's own distribution of Python3, the following modules should be installed to the AutoPkg python3 framework as they are out of the scope of the standard python modules. All the modules below are referenced by the JumpCloud AutoPkg Importer during an AutoPkg run, they need to be made available to AutoPkg's distribution of Python3
