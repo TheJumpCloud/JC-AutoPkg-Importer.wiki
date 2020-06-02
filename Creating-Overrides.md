@@ -98,43 +98,43 @@ Open the "/Users/admin/Library/AutoPkg/RecipeOverrides/OpenOffice.jumpcloud.reci
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>Identifier</key>
-	<string>local.pkg.OpenOffice</string>
-	<key>Input</key>
-	<dict>
-		<key>LANGUAGE</key>
-		<string>en-US</string>
-		<key>NAME</key>
-		<string>OpenOffice</string>
-	</dict>
-	<key>ParentRecipe</key>
-	<string>io.github.hjuutilainen.pkg.OpenOffice</string>
-	<key>ParentRecipeTrustInfo</key>
-	<dict>
-		<key>non_core_processors</key>
-		<dict/>
-		<key>parent_recipes</key>
-		<dict>
-			<key>io.github.hjuutilainen.download.OpenOffice</key>
-			<dict>
-				<key>git_hash</key>
-				<string>9c31d064520bb3838a0828071444e1367e1323b7</string>
-				<key>path</key>
-				<string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.download.recipe</string>
-				<key>sha256_hash</key>
-				<string>2af7669c40bebdf173ef465f716aa37ff3b406f0818f90bf7f91cd4d4ccd026f</string>
-			</dict>
-			<key>io.github.hjuutilainen.pkg.OpenOffice</key>
-			<dict>
-				<key>git_hash</key>
-				<string>50c594cfa99319f9efe5b932e607449dd218d684</string>
-				<key>path</key>
-				<string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.pkg.recipe</string>
-				<key>sha256_hash</key>
-				<string>f52edc5108cc8f77421d4797cd7fe933b06e494a0e9804c473815b5cf3d94d63</string>
-			</dict>
-		</dict>
-	</dict>
+    <key>Identifier</key>
+    <string>local.pkg.OpenOffice</string>
+    <key>Input</key>
+    <dict>
+        <key>LANGUAGE</key>
+        <string>en-US</string>
+        <key>NAME</key>
+        <string>OpenOffice</string>
+    </dict>
+    <key>ParentRecipe</key>
+    <string>io.github.hjuutilainen.pkg.OpenOffice</string>
+    <key>ParentRecipeTrustInfo</key>
+    <dict>
+        <key>non_core_processors</key>
+        <dict/>
+        <key>parent_recipes</key>
+        <dict>
+            <key>io.github.hjuutilainen.download.OpenOffice</key>
+            <dict>
+                <key>git_hash</key>
+                <string>9c31d064520bb3838a0828071444e1367e1323b7</string>
+                <key>path</key>
+                <string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.download.recipe</string>
+                <key>sha256_hash</key>
+                <string>2af7669c40bebdf173ef465f716aa37ff3b406f0818f90bf7f91cd4d4ccd026f</string>
+            </dict>
+            <key>io.github.hjuutilainen.pkg.OpenOffice</key>
+            <dict>
+                <key>git_hash</key>
+                <string>50c594cfa99319f9efe5b932e607449dd218d684</string>
+                <key>path</key>
+                <string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.pkg.recipe</string>
+                <key>sha256_hash</key>
+                <string>f52edc5108cc8f77421d4797cd7fe933b06e494a0e9804c473815b5cf3d94d63</string>
+            </dict>
+        </dict>
+    </dict>
 </dict>
 </plist>
 ```
@@ -169,18 +169,18 @@ The correctly formatted override file should look like the file below:
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-	<key>Identifier</key>
-	<string>local.pkg.OpenOffice</string>
-	<key>Input</key>
-	<dict>
-		<key>LANGUAGE</key>
-		<string>en-US</string>
-		<key>NAME</key>
-		<string>OpenOffice</string>
-	</dict>
-	<key>ParentRecipe</key>
-	<string>io.github.hjuutilainen.pkg.OpenOffice</string>
-	<key>Process</key>
+    <key>Identifier</key>
+    <string>local.pkg.OpenOffice</string>
+    <key>Input</key>
+    <dict>
+        <key>LANGUAGE</key>
+        <string>en-US</string>
+        <key>NAME</key>
+        <string>OpenOffice</string>
+    </dict>
+    <key>ParentRecipe</key>
+    <string>io.github.hjuutilainen.pkg.OpenOffice</string>
+    <key>Process</key>
     <array>
         <dict>
             <key>Processor</key>
@@ -189,41 +189,41 @@ The correctly formatted override file should look like the file below:
             <dict>
                 <key>JC_DIST</key>
                 <string>AWS</string>
-				<key>AWS_BUCKET</key>
-				<string>jcautopkg</string>
+                <key>AWS_BUCKET</key>
+                <string>jcautopkg</string>
                 <key>JC_SYSGROUP</key>
                 <string>AutoPkg-%NAME%-%version%</string>
-				<key>JC_TYPE</key>
-				<string>auto</string>
+                <key>JC_TYPE</key>
+                <string>auto</string>
             </dict>
         </dict>
     </array>
-	<key>ParentRecipeTrustInfo</key>
-	<dict>
-		<key>non_core_processors</key>
-		<dict/>
-		<key>parent_recipes</key>
-		<dict>
-			<key>io.github.hjuutilainen.download.OpenOffice</key>
-			<dict>
-				<key>git_hash</key>
-				<string>9c31d064520bb3838a0828071444e1367e1323b7</string>
-				<key>path</key>
-				<string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.download.recipe</string>
-				<key>sha256_hash</key>
-				<string>2af7669c40bebdf173ef465f716aa37ff3b406f0818f90bf7f91cd4d4ccd026f</string>
-			</dict>
-			<key>io.github.hjuutilainen.pkg.OpenOffice</key>
-			<dict>
-				<key>git_hash</key>
-				<string>50c594cfa99319f9efe5b932e607449dd218d684</string>
-				<key>path</key>
-				<string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.pkg.recipe</string>
-				<key>sha256_hash</key>
-				<string>f52edc5108cc8f77421d4797cd7fe933b06e494a0e9804c473815b5cf3d94d63</string>
-			</dict>
-		</dict>
-	</dict>
+    <key>ParentRecipeTrustInfo</key>
+    <dict>
+        <key>non_core_processors</key>
+        <dict/>
+        <key>parent_recipes</key>
+        <dict>
+            <key>io.github.hjuutilainen.download.OpenOffice</key>
+            <dict>
+                <key>git_hash</key>
+                <string>9c31d064520bb3838a0828071444e1367e1323b7</string>
+                <key>path</key>
+                <string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.download.recipe</string>
+                <key>sha256_hash</key>
+                <string>2af7669c40bebdf173ef465f716aa37ff3b406f0818f90bf7f91cd4d4ccd026f</string>
+            </dict>
+            <key>io.github.hjuutilainen.pkg.OpenOffice</key>
+            <dict>
+                <key>git_hash</key>
+                <string>50c594cfa99319f9efe5b932e607449dd218d684</string>
+                <key>path</key>
+                <string>~/Library/AutoPkg/RecipeRepos/com.github.autopkg.hjuutilainen-recipes/OpenOffice/OpenOffice.pkg.recipe</string>
+                <key>sha256_hash</key>
+                <string>f52edc5108cc8f77421d4797cd7fe933b06e494a0e9804c473815b5cf3d94d63</string>
+            </dict>
+        </dict>
+    </dict>
 </dict>
 </plist>
 
