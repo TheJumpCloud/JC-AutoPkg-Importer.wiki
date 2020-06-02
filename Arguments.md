@@ -14,7 +14,30 @@ Note: Your API key is stored on a local system when the above command is used, e
 
 ### JC_SYSGROUP
 
-This input variable is the name of the smart group built using system insights. In the example above AutoPkg-%NAME%-%version% should build a smart group (and command) with the name of the given software package and version. Ex. AutoPkg-Firefox-72.02
+This input variable is the name of the smart group built using system insights. In the example above AutoPkg-%NAME%-%version% should build a smart group (and command) with the name of the given software package and version. Ex. AutoPkg-Firefox-72.02. The %NAME% and %version% variables are XML variables of AutoPkg recipes which allow for dynamic naming of groups and commands within JumpCloud.
+
+The following XML code block demonstrates how a JC_SYSGROUP could be generated with the "Custom" prefix. The Firefox recipe with this JC_SYSGROUP would create a group and command titled "Custom-AutoPkg-Firefox-72.02" for example.
+
+```XML
+<key>Process</key>
+<array>
+    <dict>
+        <key>Processor</key>
+        <string>JumpCloudImporter</string>
+        <key>Arguments</key>
+        <dict>
+            <key>JC_DIST</key>
+            <string>AWS</string>
+            <key>AWS_BUCKET</key>
+            <string>jcautopkg</string>
+            <key>JC_SYSGROUP</key>
+            <string>Custom-AutoPkg-%NAME%-%version%</string>
+            <key>JC_TYPE</key>
+            <string>auto</string>
+        </dict>
+    </dict>
+</array>
+```
 
 ### JC_USER
 
@@ -36,6 +59,8 @@ Is the installed version of Firefox up to date (based on the recipe definition)?
 If a system does not have Firefox or if a system has an out-of-date version of Firefox, it would be added to the group. Systems assigned to this group and corresponding command are scheduled to run the command once. After the command runs, the system is removed from the the group.
 
 **update**: This type of AutoPkg run builds a system group (if it does not exist) and only adds systems which currently have the AutoPkg app installed. Those systems who's version of the app are out of data are kept in the system group. This run type can remove systems without the specified app from the system group if the group exists and systems without the group are in that group. Admins who only wish to update systems with an app can use the update type to run app updates.
+
+**manual**: This type of AutoPkg run builds a command and skips the group creation steps. This type of AutoPkg run is provided for users who wish to do all system assignments manually.
 
 ### JC_DIST
 
