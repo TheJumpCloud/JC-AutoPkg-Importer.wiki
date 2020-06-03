@@ -94,3 +94,89 @@ The following override block specifies "myS3BucketName" as the destination bucke
     </dict>
 </array>
 ```
+
+### JC_TRIGGER
+
+Commands can be scheduled on a recurring or time based trigger. This variable type enables AutoPkg commands to be installed on a rotating 15 min basis or every day at noon for example. When repeating commands are built with the JC AutoPkg Importer, they are triggered immediately and again on the recurring schedule.
+
+This variable is set to False by default, if the JC_Trigger is set to true, the recipe will look for the JC_REPEAT_TYPE and JC_REPEAT_CRON variables to set the repeating triggers on the generated command. The following key pair is required to set repeating triggers on commands.
+
+```XML
+<key>JC_TRIGGER</key>
+<true/>
+```
+
+### JC_REPEAT_TYPE
+
+This variable controls the command's scheduled repeat type. If the JC_TRIGGER variable is set to true, the JC_REPEAT_TYPE variable is required.
+
+Valid argument input:
+minute, hour, day, week, month
+
+### JC_REPEAT_CRON
+
+This variable should contain a crontab formatted string to set the repeating type numerical value and time of day trigger. If the JC_TRIGGER variable is set to true, the JC_REPEAT_CRON variable is required.
+
+Valid argument examples:
+
+A recipe override with the following process block would schedule the auto generated command to run every 5 mins.
+
+```XML
+<key>Process</key>
+    <array>
+        <dict>
+            <key>Processor</key>
+            <string>JumpCloudImporter</string>
+            <key>Arguments</key>
+            <dict>
+                <key>JC_DIST</key>
+                <string>AWS</string>
+                <key>AWS_BUCKET</key>
+                <string>jcautopkg</string>
+                <key>JC_SYSGROUP</key>
+                <string>AutoPkg-%NAME%-%version%</string>
+                <key>JC_TYPE</key>
+                <string>auto</string>
+                <key>JC_TRIGGER</key>
+                <true/>
+                <key>JC_REPEAT_TYPE</key>
+                <string>minute</string>
+                <key>JC_REPEAT_CRON</key>
+                <string>0 */5 * * * *</string>
+            </dict>
+        </dict>
+    </array>
+```
+
+Schedule command to run hourly
+
+```XML
+<key>JC_TRIGGER</key>
+<true/>
+<key>JC_REPEAT_TYPE</key>
+<string>hour</string>
+<key>JC_REPEAT_CRON</key>
+<string>0 0 */1 * * *</string>
+```
+
+Schedule weekly run of command, on Thursdays to run at Noon on the system clock.
+
+```XML
+<key>JC_TRIGGER</key>
+<true/>
+<key>JC_REPEAT_TYPE</key>
+<string>week</string>
+<key>JC_REPEAT_CRON</key>
+<string>0 00 12 * * 4</string>
+```
+
+Schedule weekly run of command, Mondays, Tuesdays, Wednesdays, Thursdays and Fridays at Noon on the system clock.
+
+```XML
+<key>JC_TRIGGER</key>
+<true/>
+<key>JC_REPEAT_TYPE</key>
+<string>week</string>
+<key>JC_REPEAT_CRON</key>
+<string>0 00 12 * * 1,2,3,4,5</string>
+```
