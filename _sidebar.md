@@ -15,4 +15,4 @@
 
 ### Troubleshooting
 
-* [Testing](Testing)
+* [Debugging](Debugging)
