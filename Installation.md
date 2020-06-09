@@ -47,6 +47,8 @@ Currently, a 1MB file size limit exists for all files on JumpCloud commands, as 
 
 Setup AWS Credentials:
 
+AWS requests are cryptographically signed through the AWS CLI. To configure AWS credentials to connect to your AWS S3 Bucket run the `aws configure` command at any terminal window. Amazon's documentation on [configuring the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html) documents this process.
+
 ```bash
 aws configure
 ```
