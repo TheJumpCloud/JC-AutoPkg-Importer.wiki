@@ -8,13 +8,13 @@ JumpCloud can leverage [AutoPkg](https://github.com/autopkg/autopkg) to automate
 
 The JumpCloud AutoPkg Importer is an [AutoPkg recipe processor](https://github.com/autopkg/autopkg/wiki/Processor-Locations) designed to help automate software deployments and updates.
 
-This processor is in early access, functionality many change over time. The JC-AutoPkg-Importer uses Amazon Web Services S3 Buckets to store .pkg files and the JumpCloud APIs to generate dynamic commands which link to the objects stored in S3.
+This processor is in early access, functionality may change over time. The JC-AutoPkg-Importer uses Amazon Web Services S3 Buckets to store .pkg files and the JumpCloud APIs to generate dynamic commands which link to the objects stored in S3.
 
 ![autopkg workflow](images/AutoPkg%20Diagram.png)
 
 In general, the intended use of this processor is to enable the following workflow:
 
-Software .pkg files are generated from AutoPkg .pkg Recipes. That software package is uploaded to an AWS S3 Bucket for storage a link to that bucket object is then generated. A dynamic group and command are generated in JumpCloud. The dynamic JumpCloud system group contains systems that don't have or require the updated version of that software package. The dynamic JumpCloud command targets the system group and installs the software package uploaded to the AWS S3 Bucket. The command is run and JumpCloud systems install the latest version of the software package.
+Software .pkg files are generated from AutoPkg .pkg Recipes. That software package is uploaded to an AWS S3 Bucket for storage. A link to that bucket object is then generated. A dynamic group and command are generated in JumpCloud. The dynamic JumpCloud system group contains systems that don't have or require the updated version of that software package. The dynamic JumpCloud command targets the system group and installs the software package uploaded to the AWS S3 Bucket. The command is run and JumpCloud systems install the latest version of the software package.
 
 The workflow should be throughly tested before deploying to development systems. Additional deployment scenarios are outlined in the [software deployment wiki page](Deployment-Scenarios.md).
 
