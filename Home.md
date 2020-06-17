@@ -17,3 +17,7 @@ In general the intended use of this processor is to enable the following workflo
 Software .pkg files are generated from AutoPkg Recipes. That software package is uploaded to an AWS S3 Bucket for storage a link to that bucket object is then generated. A dynamic group and command are generated in JumpCloud. The dynamic JumpCloud system group contains systems that don't have or require the updated version of that software package. The dynamic JumpCloud command targets the system group and installs the software package uploaded to the AWS S3 Bucket. The command is run and JumpCloud systems install the latest version of the software package.
 
 Additional deployment scenarios are outlined in the [software deployment wiki page](Deployment-Scenarios.md).
+
+## Note on licensing
+
+Although the JumpCloud-AutoPkg-Importer is licensed under Apache the various libraries required to run the processor may be licensed under a different software license agreement.
