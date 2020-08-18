@@ -20,4 +20,4 @@ The workflow should be throughly tested before deploying to development systems.
 
 ## Note on licensing
 
-Although the JumpCloud-AutoPkg-Importer is licensed under Apache the various libraries required to run the processor may be licensed under a different software license agreement. By using the JumpCloud API python library in this project you agree to the JumpCloud [Terms and Service](https://jumpcloud.com/legal).
+Although the JumpCloud-AutoPkg-Importer is licensed under Apache, the various libraries required to run the processor may be licensed under different terms.  Please check the applicable terms for each library or component.  By using the JumpCloud API python library required by this project, you agree to the JumpCloud [Terms of Service](https://jumpcloud.com/legal).
