@@ -3,12 +3,16 @@
 The following assets are required to run the JC-AutoPkg-Importer
 
 - [JumpCloud Tenant](https://jumpcloud.com/)
+- Git
 - [AutoPkg 2.x+](https://github.com/autopkg/autopkg/releases)
 - [awscli](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html)
 - S3 Storage Bucket to store AutoPkg Packages
 - Python Modules installed to AutoPkg's embedded copy of Python
   - JumpCloud APIs [V1 and V2](https://github.com/TheJumpCloud/jcapi-python)
   - [Boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/quickstart.html)
+
+### Install Git
+On a macOS system, if Git is not installed, open a new Terminal window and type 'git'. A prompt to install Apple's command-line developer tools (which include Git) will appear. Follow the prompt to install the command-line tools.
 
 ### Installing AutoPkg and the JC-AutoPkg-Importer
 
