@@ -33,7 +33,7 @@ Copy and paste the following code block into a recipe override below the "Parent
             <key>JC_SYSGROUP</key>
             <string>AutoPkg-%NAME%-%version%</string>
             <key>JC_TYPE</key>
-            <string>manual</string>
+            <string>auto</string>
         </dict>
     </dict>
 </array>
