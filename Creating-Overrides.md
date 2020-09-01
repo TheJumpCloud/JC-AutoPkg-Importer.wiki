@@ -28,10 +28,12 @@ Copy and paste the following code block into a recipe override below the "Parent
         <dict>
             <key>JC_DIST</key>
             <string>AWS</string>
+            <key>AWS_BUCKET</key>
+            <string>jcautopkg</string>
             <key>JC_SYSGROUP</key>
             <string>AutoPkg-%NAME%-%version%</string>
             <key>JC_TYPE</key>
-            <string>auto</string>
+            <string>manual</string>
         </dict>
     </dict>
 </array>
