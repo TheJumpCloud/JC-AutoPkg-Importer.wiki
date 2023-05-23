@@ -78,6 +78,10 @@ If a system does not have Firefox or if a system has an out-of-date version of F
 
 **manual**: This type of AutoPkg run builds a command and skips the group creation steps. This type of AutoPkg run is provided for users who wish to do all system assignments manually.
 
+### JC_SI_APP_NAME
+
+The JumpCloud System Insights Application Name variable is used in conjunction with the JC_TYPE variable. It's required to use this variable on recipes with the auto or update JC_Type. When specified, the importer will query applications on devices with this value. The value is case-sensitive and must match a name of application as it's listed in the [system insights applications endpoint](https://docs.jumpcloud.com/api/2.0/index.html#tag/System-Insights/operation/systeminsights_list_apps) without the .app text. For example, the application Google Chrome is listed as "Google Chrome.app" when creating a recipe override to update chrome on devices, the JC_SI_APP_NAME for that override would be 'Google Chrome'. Systems with Google Chrome would be identified by the text in this variable value. 
+
 ### JC_DIST
 
 During the beta development of this processor only "AWS" (Amazon Web Services) can be passed into this field. Other distribution endpoints have not yet been developed.
